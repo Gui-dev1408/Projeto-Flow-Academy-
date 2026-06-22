@@ -27,8 +27,8 @@ body::before {
 }
 a { color:inherit; text-decoration:none; }
 button,input,select,textarea { font:inherit; }
-h1,h2,h3,.brand-copy strong,.metric-value { font-family:'Syne',sans-serif; letter-spacing:0; }
-.muted,.page-heading p,.metric-label,.metric-meta,.top-path span,.brand-copy span { color:var(--muted); }
+h1,h2,h3,.metric-value { font-family:'Syne',sans-serif; letter-spacing:0; }
+.muted,.page-heading p,.metric-label,.metric-meta,.top-path span { color:var(--muted); }
 .positive { color:var(--teal)!important; }
 .warning { color:var(--accent2)!important; }
 .stack { display:grid; gap:18px; }
@@ -44,22 +44,20 @@ h1,h2,h3,.brand-copy strong,.metric-value { font-family:'Syne',sans-serif; lette
 .auth-title { margin:30px 0 8px; font-size:clamp(2rem,6vw,2.7rem); line-height:1; }
 .auth-subtitle { margin:0 0 24px; }
 
-/* Marca e menu lateral */
-.brand { display:inline-flex; align-items:center; gap:12px; }
-.brand-mark {
-  display:grid; width:42px; height:42px; place-items:center; color:#130e03;
-  border:1px solid rgba(251,191,36,.55); border-radius:14px;
-  background:linear-gradient(135deg,var(--accent2),var(--accent)); box-shadow:0 0 34px rgba(245,158,11,.28);
-  font-family:'Syne',sans-serif; font-weight:800;
+/* Marca oficial do Flow Academy usada no login e na barra lateral. */
+.brand { display:inline-flex; align-items:center; }
+.brand-logo {
+  display:block; width:118px; height:118px; object-fit:contain;
+  background:transparent; filter:drop-shadow(0 8px 16px rgba(0,0,0,.28));
 }
-.brand-copy strong,.brand-copy span { display:block; }
-.brand-copy span { margin-top:3px; font-size:.74rem; }
+.sidebar .brand { width:100%; justify-content:center; }
+.sidebar .brand-logo { width:114px; height:114px; }
 .sidebar {
   position:fixed; z-index:30; inset:0 auto 0 0; display:flex; width:var(--sidebar); flex-direction:column;
   border-right:1px solid var(--border); background:rgba(17,17,24,.9);
   box-shadow:18px 0 45px rgba(0,0,0,.25); backdrop-filter:blur(18px);
 }
-.sidebar-header { padding:24px 22px 18px; border-bottom:1px solid rgba(42,42,63,.7); }
+.sidebar-header { padding:14px 22px; border-bottom:1px solid rgba(42,42,63,.7); }
 .sidebar-content { min-height:0; flex:1; overflow-y:auto; padding:18px 14px; }
 .sidebar-footer { padding:16px; border-top:1px solid rgba(42,42,63,.75); }
 .nav-section { margin-bottom:22px; }

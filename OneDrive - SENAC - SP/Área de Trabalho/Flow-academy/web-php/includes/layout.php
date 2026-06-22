@@ -96,14 +96,13 @@ function appInicio($titulo, $area, $ativo, $prefixo = '../../')
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= e($titulo) ?> | Flow Academy Platform</title>
   <link href="<?= e($prefixo) ?>assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="<?= e($prefixo) ?>assets/css/main.css?v=20260617-1">
+  <link rel="stylesheet" href="<?= e($prefixo) ?>assets/css/main.css?v=20260622-2">
 </head>
 <body class="app-shell">
   <aside class="sidebar" aria-label="Navegacao principal">
     <div class="sidebar-header">
       <a class="brand" href="<?= e($prefixo . $dashboardUsuario) ?>">
-        <span class="brand-mark">F</span>
-        <span class="brand-copy"><strong>Flow Academy</strong><span>Gestao Academica Presencial</span></span>
+        <img class="brand-logo" src="<?= e($prefixo) ?>assets/images/logo-flow-academy-gold.jpg" alt="Logo Flow Academy">
       </a>
     </div>
     <div class="sidebar-content">

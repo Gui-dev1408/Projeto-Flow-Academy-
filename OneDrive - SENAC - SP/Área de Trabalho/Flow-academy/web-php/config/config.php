@@ -1,7 +1,8 @@
 <?php
 
 // Configuracao central da conexao com o MySQL.
-// Altere estes dados se o seu MySQL estiver em outro servidor.
+// O MySQL roda no mesmo computador do Apache/XAMPP, por isso usamos localhost.
+// A aplicacao usa uma conta propria, sem depender do usuario root do MySQL.
 $host = '10.91.47.67';
 $dbname = 'flow_academy';
 $usuario = 'root';

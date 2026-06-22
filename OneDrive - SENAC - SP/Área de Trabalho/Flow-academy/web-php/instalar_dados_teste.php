@@ -268,14 +268,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dados de Teste | Flow Academy Platform</title>
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/main.css?v=20260617-1">
+  <link rel="stylesheet" href="assets/css/main.css?v=20260622-2">
 </head>
 <body class="auth-shell">
   <!-- Tela simples para executar a carga de dados de teste. -->
   <main class="auth-card">
     <a class="brand" href="login.php">
-      <span class="brand-mark">F</span>
-      <span class="brand-copy"><strong>Flow Academy</strong><span>Instalacao de demonstracao</span></span>
+      <img class="brand-logo" src="assets/images/logo-flow-academy-gold.jpg" alt="Logo Flow Academy">
     </a>
     <h1 class="auth-title">Dados de teste</h1>
     <p class="auth-subtitle">Use depois de importar o arquivo <strong>database/flow 3.0.sql</strong> no MySQL.</p>

@@ -6,9 +6,10 @@ Projeto PHP simples usando Bootstrap 5 local, um tema visual reduzido do Flow Ac
 
 1. Copie a pasta `web-php` para o `htdocs` do XAMPP ou para a pasta publica do seu servidor PHP.
 2. Abra o phpMyAdmin e importe o arquivo `database/flow 3.0.sql`.
-3. Confira os dados de conexao em `config/config.php`.
-4. Acesse `http://localhost/web-php/instalar_dados_teste.php` e clique em criar dados de teste.
-5. Depois acesse `http://localhost/web-php/login.php`.
+3. Execute `database/criar_usuario_aplicacao.sql` no MySQL Workbench ou phpMyAdmin conectado como administrador.
+4. Confira os dados de conexao em `config/config.php`.
+5. Acesse `http://localhost/web-php/instalar_dados_teste.php` e clique em criar dados de teste.
+6. Depois acesse `http://localhost/web-php/login.php`.
 
 ## Usuarios de teste
 

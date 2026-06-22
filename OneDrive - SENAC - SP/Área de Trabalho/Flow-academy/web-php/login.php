@@ -41,14 +41,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Login | Flow Academy Platform</title>
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/main.css?v=20260617-1">
+  <link rel="stylesheet" href="assets/css/main.css?v=20260622-2">
 </head>
 <body class="auth-shell">
   <!-- Card central com marca, formulario e mensagens de erro. -->
   <main class="auth-card">
     <a class="brand" href="login.php">
-      <span class="brand-mark">F</span>
-      <span class="brand-copy"><strong>Flow Academy</strong><span>Sistema de Gestao Academica Presencial</span></span>
+      <img class="brand-logo" src="assets/images/logo-flow-academy-gold.jpg" alt="Logo Flow Academy">
     </a>
     <h1 class="auth-title">Acesso institucional</h1>
     <p class="auth-subtitle">Entre com um usuario cadastrado na tabela usuarios do banco flow_academy.</p>
